@@ -1,0 +1,20 @@
+{
+  "name": "@sada0918/math-lib",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/sada0918/math-lib#readme",
+  "bugs": {
+    "url": "https://github.com/sada0918/math-lib/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sada0918/math-lib.git"
+  },
+  "license": "ISC",
+  "author": "sada",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
